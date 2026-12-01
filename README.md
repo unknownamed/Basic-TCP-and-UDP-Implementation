@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# TCP / UDP Socket Programming in C
+# TCP·UDP 에코 통신과 전송 속도 실험
 
 **Windows Winsock으로 TCP·UDP 에코 통신과 전송 속도 비교 실험을 구현한 네트워크 프로그래밍 과제입니다.**
 
