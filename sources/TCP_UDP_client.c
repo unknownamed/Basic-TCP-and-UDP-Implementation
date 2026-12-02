@@ -4,24 +4,32 @@
 #include <windows.h> //전송 속도를 제한하기 위해 프로세스를 멈추는 Sleep()함수 활용
 #include <time.h>    //throuput 측정용 ms측정을 위해 clock()함수
 
+enum { MAX_PACKET_SIZE = 2000 };
+
 int UDP_client(int speed_select); // UDP 클라이언트 함수, 전송 속도 조절가능
 int TCP_client(int speed_select); // TCP 클라이언트 함수, 전송 속도 조절가능
 
 int main()
 {
     int TCP_UDP_mode, speed_select;
-    int speed[3] = {500, 1000, 2000};
+    int speed[3] = {500, 1000, MAX_PACKET_SIZE};
 
     while (TRUE)
     {
         printf("Select TCP or UDP (TCP is '1', UDP is '2', Quit is '3') : ");
-        scanf("%d", &TCP_UDP_mode);
+        if (scanf("%d", &TCP_UDP_mode) != 1)
+            break;
 
         if (TCP_UDP_mode == 3)
             break;
 
         printf("Select transport speed (1. 500bytes/sec 2. 1000bytes/sec 3. 2000bytes/sec) : ");
-        scanf("%d", &speed_select);
+        if (scanf("%d", &speed_select) != 1)
+            break;
+        if (speed_select < 1 || speed_select > 3) {
+            puts("Select a speed from 1 to 3.");
+            continue;
+        }
 
         if (TCP_UDP_mode == 1)
             TCP_client(speed[speed_select - 1]);
@@ -59,7 +67,7 @@ int TCP_client(int speed_select)
     else
         printf("Connected to the server.\n");
 
-    char send_message[speed_select];
+    char send_message[MAX_PACKET_SIZE];
     memset(send_message, 'T', speed_select); // 더미 데이터채우기
 
     printf("Send dummy data (speed %d bytes/sec) to the server during 5 second. \n", speed_select);
@@ -114,7 +122,7 @@ int UDP_client(int speed_select)
     server_addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK); // 접속할 서버의 주소(하나의 컴퓨터에서 서버 클라이언트 모두 띄워 통신)
     server_addr.sin_port = htons(5000);                   // 포트넘버
 
-    char send_message[speed_select];
+    char send_message[MAX_PACKET_SIZE];
     memset(send_message, 'U', speed_select); // 더미 데이터채우기
 
     printf("Send dummy data (speed %d bytes/sec) to the server during 5 second. \n", speed_select);

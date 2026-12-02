@@ -16,17 +16,23 @@
 
 <a href="docs/images/tcp-echo-demo.gif"><img src="docs/images/tcp-echo-demo.gif" width="720" alt="TCP 서버 연결, 메시지 전송, 에코 응답과 종료"></a>
 
+[TCP 에코 시연](docs/demo/playback-1.mp4)
+
 서버 실행 → 클라이언트 연결 → 메시지 전송 → 에코 응답 → `quit` 종료 흐름입니다.
 
 ### UDP 에코 통신
 
 <a href="docs/images/udp-echo-demo.gif"><img src="docs/images/udp-echo-demo.gif" width="720" alt="UDP 메시지 전송, 서버 수신, 에코 응답과 종료"></a>
 
+[UDP 에코 시연](docs/demo/playback-2.mp4)
+
 데이터그램 전송과 서버의 응답을 확인할 수 있습니다.
 
 ### 전송 속도 실험
 
 <a href="docs/images/tcp-udp-throughput-demo.gif"><img src="docs/images/tcp-udp-throughput-demo.gif" width="720" alt="프로토콜과 속도를 선택하고 TCP UDP 5초 전송 결과 확인"></a>
+
+[전송 속도 비교 시연](docs/demo/playback-3.mp4)
 
 TCP 500 bytes/sec와 UDP 1,000 bytes/sec를 선택해 각각 5초 동안 전송한 로컬 실행 예시입니다. 화면의 수치는 해당 실행에서 프로그램이 출력한 값입니다.
 
@@ -47,6 +53,8 @@ sequenceDiagram
     C->>S: 메시지 전송 (TCP 또는 UDP)
     S-->>C: 받은 메시지 반환
 ```
+
+Windows에서 MSVC로도 소스 6개를 컴파일했습니다. 전송 실험 클라이언트는 500·1,000·2,000바이트 중 선택한 길이만큼 고정 크기 버퍼를 사용합니다.
 
 ## 빌드
 
