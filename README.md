@@ -14,7 +14,7 @@
 
 ### TCP 에코 통신
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-1.mp4"><img src="docs/images/tcp-echo-demo.gif" width="720" alt="TCP 서버 연결, 메시지 전송, 에코 응답과 종료"></a>
+<img src="docs/images/tcp-echo-demo.gif" width="720" alt="TCP 서버 연결, 메시지 전송, 에코 응답과 종료">
 
 [TCP 에코 시연](https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-1.mp4)
 
@@ -22,7 +22,7 @@
 
 ### UDP 에코 통신
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-2.mp4"><img src="docs/images/udp-echo-demo.gif" width="720" alt="UDP 메시지 전송, 서버 수신, 에코 응답과 종료"></a>
+<img src="docs/images/udp-echo-demo.gif" width="720" alt="UDP 메시지 전송, 서버 수신, 에코 응답과 종료">
 
 [UDP 에코 시연](https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-2.mp4)
 
@@ -30,7 +30,7 @@
 
 ### 전송 속도 실험
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-3.mp4"><img src="docs/images/tcp-udp-throughput-demo.gif" width="720" alt="프로토콜과 속도를 선택하고 TCP UDP 5초 전송 결과 확인"></a>
+<img src="docs/images/tcp-udp-throughput-demo.gif" width="720" alt="프로토콜과 속도를 선택하고 TCP UDP 5초 전송 결과 확인">
 
 [전송 속도 비교 시연](https://cdn.jsdelivr.net/gh/unknownamed/Basic-TCP-and-UDP-Implementation@1eaeffcbca61f9e7ce1a4c5eaa2be4a75d15c419/docs/demo/playback-3.mp4)
 
