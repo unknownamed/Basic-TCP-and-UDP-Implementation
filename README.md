@@ -4,10 +4,6 @@
 
 서버·클라이언트의 소켓 생성부터 데이터 송수신까지 구현하고, 지연·손실 조건에 따른 결과를 보고서로 정리했습니다.
 
-`C` · `Winsock2` · `GCC` · `GNU Make` · `Clumsy`
-
-[실험 과정·결과](LEARNING-NOTES.md) · [제출 보고서 PDF](docs/보고서.pdf) · [소스 모음](sources)
-
 ## 실행 시연
 
 원본 C 소스를 Windows에서 컴파일해 서버와 클라이언트를 실행했습니다. 아래 GIF는 실제 콘솔 출력을 16:9 프레임에 배치한 데모입니다.
@@ -37,6 +33,10 @@
 TCP 500 bytes/sec와 UDP 1,000 bytes/sec를 선택해 각각 5초 동안 전송한 로컬 실행 예시입니다. 화면의 수치는 해당 실행에서 프로그램이 출력한 값입니다.
 
 [빌드·실행 환경](docs/demo-capture.md)
+
+`C` · `Winsock2` · `GCC` · `GNU Make` · `Clumsy`
+
+[실험 과정·결과](LEARNING-NOTES.md) · [제출 보고서 PDF](docs/보고서.pdf) · [소스 모음](sources)
 
 ## 구현 구성
 
